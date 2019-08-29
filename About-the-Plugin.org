@@ -6,14 +6,15 @@ The Admin will have to inform / settle the discount fees with the merchants on t
 This has to be communicated to the administrators before using the plug-in.
 
 Coupon Plug-in Specifications / Limitations 
-    Admin-only creation, merchants cannot create their own discounts
-    Only 1 coupon per checkout at review page
-    Buyer can use same coupon in multiple checkouts (i.e. does not validate the user)
-    Merchant cannot opt out of coupons
-    There will only be percentage discounts
-    Guests cannot use coupons - coupon field will be hidden for guest checkout
-    Discount amount will be reflected in Buyer Purchase History Details and Seller Order History Details
-    Discounts can be unlimited or limited
+    -Admin-only creation, merchants cannot create their own discounts
+    -Only 1 coupon per checkout at review page
+    -Buyer can use same coupon in multiple checkouts (i.e. does not validate the user)
+    -Merchant cannot opt out of coupons
+    -There will only be percentage discounts
+    -Guests cannot use coupons - coupon field will be hidden for guest checkout
+    -Discount amount will be reflected in Buyer Purchase History Details and Seller Order History Details
+    -Discounts can be unlimited or limited
         Unlimited: Will not have a time period, can be used until admin turns it off
-        Limited: Coupon code is generated, admin can set number of redemptions per code, code will be unuseable once fully redeemed. Admin can increase max redemptions to activate coupon again
+        Limited: Coupon code is generated, admin can set number of redemption per code, code will be unusable once         fully redeemed. 
+Admin can increase max redemption to activate coupon again
         Coupon type cannot be changed after created (i.e. once Unlimited, forever unlimited, there will not be the YES/NO toggle when editing a coupon)
